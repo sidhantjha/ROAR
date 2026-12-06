@@ -1,5 +1,9 @@
 # ROAR — next-chat handoff
 
+## Latest next action (2026-12-06)
+Campaign finished 35 attempts with no new best; baseline itself reached319.60 once. Diagnose failure hotspots and baseline variability offline with Codex before constrained BO. Then global line/speed and joint optimization, residual RL, architectural changes if needed. See ACTIVE_WORK.md.
+
+
 ## Latest validation checkpoint (2026-12-05)
 B (S2 mu3.43, widening .85m) repeated319.60 s clean; A repeated319.65 s clean. Preview `python -m our_implementation.experiments --campaign --minutes 120 --dry-run`, then run `--campaign --minutes 120 --headless` from local winner repo root. Inspect campaign summary afterward. Adaptive scheduler still needs live validation.
 
