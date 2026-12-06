@@ -122,3 +122,6 @@ User-supplied batch 51ad9972e224: 8 complete, 1 collision, plus previous baselin
 
 ## Capability rebuild (2026-12-05)
 User-reported Codex offline result: bootstrap-frame filtering bug fixed. 62,570 valid response rows from 10 experiments including one pre-collision trace; 44 supported cells vs 42 in two-run baseline. New braking cells: 30–40 m/s with lateral demand >=15 m/s²; 70–80 m/s with lateral demand 5–<15 m/s². Demonstrated responses, not physical limits. Rebuild ID capability_rebuild_191418c3. Adaptive campaign and A/B validation implemented locally, offline checks reported passed, live runs pending.
+
+## A/B validation batch 3ef837e0029d (2026-12-05)
+A 319.65 s, B 319.60 s, both complete without collision. B repeated previous319.60 exactly (two clean races). A prior319.60. Batch wall duration282.844s. Capability aggregation populated 12 sources and 44 cells, no analysis errors. User-reported local results; no source code synced.
