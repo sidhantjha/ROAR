@@ -125,3 +125,6 @@ User-reported Codex offline result: bootstrap-frame filtering bug fixed. 62,570 
 
 ## A/B validation batch 3ef837e0029d (2026-12-05)
 A 319.65 s, B 319.60 s, both complete without collision. B repeated previous319.60 exactly (two clean races). A prior319.60. Batch wall duration282.844s. Capability aggregation populated 12 sources and 44 cells, no analysis errors. User-reported local results; no source code synced.
+
+## Extended adaptive campaign 1c13de4b6b55 (2026-12-06)
+35 attempts: 27 complete, 8 collisions; wall5221.426s; stop screening candidates exhausted. No improvement below319.60. Six controls:319.70,319.75,319.65,319.60,319.70,319.75 (median319.70). S2 width .825 repeat319.60/319.70; S4 grip3.13 on B319.60 once; S3 threshold161 repeat319.65/319.70. Five failures last observed WP1313–1315, two WP814, one WP472. Aggregate 47 sources, 45 supported cells; newly listed 40–50 m/s low lateral braking cell vs current baseline comparison. No analysis errors. User-supplied local summary, not direct simulator verification.
