@@ -1,5 +1,9 @@
 # ROAR — next-chat handoff
 
+## Latest next action (2026-12-05)
+In local ROAR-Winner-2026 root, run `python -m our_implementation.experiments --validate-best --headless`; inspect both repeat outcomes, then preview and run `--campaign --minutes 120 --dry-run` and `--campaign --minutes 120 --headless` if appropriate. Capability aggregation fixed offline (62,570 rows, 44 cells). Adaptive scheduler live validation pending. See ACTIVE_WORK.md latest entry. Local implementation is not on canonical main.
+
+
 **Checkpoint date:** 2026-11-16. **Canonical home:** public GitHub repository `sidhantjha/ROAR`, root `AGENTS.md` plus six companion files, `main`. This is a knowledge checkpoint, **not** a push or verification of the user's recent local controller/CSV files.
 
 1. **Mission:** fastest reliable, rules-compliant Berkeley ROAR Fall 2026 three-lap autonomous CARLA Monza controller; optimize and measure against best observed **417.30 s**.
