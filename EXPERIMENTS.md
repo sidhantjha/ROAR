@@ -113,3 +113,6 @@ First diagnose local `brake_test_straight.py` and its pre-abort CSV: waypoint, s
 
 ## Latest reproduction (2026-12-05)
 User-reported separate HKIS local checkout completed 319.70 s (official winning result 319.65 s). Codex read-only audit reports local splits 110.35 / 104.40 / 104.95 s, peak 257.3 km/h and checkout commit 5b0e7af4c02d72eddc2acdb08464bf48ed25acf5. Full-rate trace not supplied; no new physical envelope or parameter optimization result yet.
+
+## First live performance audit (2026-12-05)
+User screenshots/model confirm generated GG, speed-binned GG, section profiles and potential map in local `our_implementation/outputs/telemetry_20261205_202351_607592`. Model max observed 71.4806454 m/s; observed P90 full brake 18.7589 m/s² at 60–70 m/s. Diagnostic profile underpredicts actual race, particularly S6–7. No validated gain or physical limit. Section 0 plot timing anomalous; low-speed acceleration spikes need review. Next baseline replay validation.
