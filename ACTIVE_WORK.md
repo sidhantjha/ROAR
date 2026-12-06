@@ -1,5 +1,9 @@
 # ROAR — active workstream: section-tuned Pure Pursuit
 
+## Automated sweep milestone (2026-12-05)
+User-reported live headless baseline 319.70 s, telemetry CSV and individual analysis outputs generated. Initial 3x3 Section 2 grip/widening grid completed across baseline and batch 51ad9972e224: 3.43 with .85/.90/.95 m =319.60/319.60/319.65 s; 3.45 =319.65/319.70/319.65; 3.47 =319.70/collision/319.75. Batch itself eight complete and one collision, previous baseline reused in ranking; final baseline check 319.70. Candidate gain .10 s unvalidated; no physical grip conclusion. Batch capability_sources and supported_cells empty despite individual analysis working. Next fix aggregate evidence discovery and validate two best candidates with repeated runs before broader constrained BO. Startup refusal was manually running CARLA; close before framework launch. Local implementation not synced to canonical repo.
+
+
 ## Live analysis milestone (2026-12-05)
 User ran separate local `ROAR-Winner-2026` with new `our_implementation` telemetry and offline analysis; screenshots confirm eight analysis outputs and vehicle_model.json supplied. Observed top 71.48065 m/s; P90 lateral by 20–30/40–50/50–60/60–70 m/s bins 26.19/24.24/12.84/2.02 m/s², reflecting sampled driving rather than physical limits. Full-brake P90 17.01/18.40/18.76 at 40–50/50–60/60–70 m/s. Diagnostic speed profile substantially below actual flying lap, especially S6–7; cannot rank improvement from negative gaps. Section 0 plot has suspicious ~380 s axis, possible grouping/time reset issue. Next audit telemetry alignment, launch outliers, section 0 lap grouping, driven curvature, speed bin limits and feasibility replay of measured baseline before optimization. Source and raw telemetry not remotely verified; user supplied screenshots/model only.
 
