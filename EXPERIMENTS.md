@@ -110,3 +110,6 @@ First diagnose local `brake_test_straight.py` and its pre-abort CSV: waypoint, s
 ## I. Curvature-threshold corner ranges (user executed, 2026-11-17)
 - Existing `analyze_track.py` on original 2,775 Monza centerline waypoints printed smoothed curvature threshold regions (`radius <75 m`): WP495–538, 691–713, 724–724, 864–882, 1365–1378, 1461–1475, 1958–1958, 1980–1983, 2713–2760. A one-waypoint group is not a meaningful tuning section; region detection misses some discrete curvature peaks (notably WP1963 and WP2073) under smoothing.
 - **Provisional padded centerline experiment sections (not verified safe or optimal):** C1 WP480–550; C2 675–740; C3 845–895; C4 1345–1395; C5 1440–1495; C6 1935–2010; C7 2050–2095; C8 2690–2774. Source of C7 is raw discrete high-curvature candidate WP2073; C6 incorporates WP1963 and brief isolated nearby threshold regions. Tune initial independent lateral acceleration caps only after an actual race comparison.
+
+## Latest reproduction (2026-12-05)
+User-reported separate HKIS local checkout completed 319.70 s (official winning result 319.65 s). Codex read-only audit reports local splits 110.35 / 104.40 / 104.95 s, peak 257.3 km/h and checkout commit 5b0e7af4c02d72eddc2acdb08464bf48ed25acf5. Full-rate trace not supplied; no new physical envelope or parameter optimization result yet.
