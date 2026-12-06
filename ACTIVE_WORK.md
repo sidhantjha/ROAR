@@ -1,5 +1,9 @@
 # ROAR — active workstream: section-tuned Pure Pursuit
 
+## A/B validation completed (2026-12-05)
+User-supplied batch 3ef837e0029d: A (S2 mu3.43, widening .90m) repeat319.65 vs prior319.60; B (mu3.43, .85m) repeat319.60 vs prior319.60, both clean. B preferred provisional incumbent, 2/2 clean at319.60, not robust reliability proof. Aggregate sources now 12 including one collision trace; 44 supported cells and no analysis errors. Next preview `python -m our_implementation.experiments --campaign --minutes 120 --dry-run` then run `--campaign --minutes 120 --headless`. Adaptive campaign live execution still unverified. Local implementation not synced to canonical repo.
+
+
 ## Capability aggregation fix and adaptive campaign (2026-12-05)
 User supplied Codex report: bootstrap frame-zero transition falsely truncated recordings; fixed skip bootstrap, stop on subsequent contact/gap/command mismatch, trim failed-run tail. Offline rebuild 62,570 valid rows from 10 experiments, 44 supported cells vs 42 baseline; new braking cells 30–40 m/s lateral >=15 m/s² and 70–80 m/s lateral 5–<15 m/s². Local campaign.py added; experiments.py, experiment_analysis.py, README updated. Offline checks reported passed; no live validation of new scheduler. Next run `python -m our_implementation.experiments --validate-best --headless` (3.43 grip with .90 and .85 m), inspect results, preview `--campaign --minutes 120 --dry-run`, then `--campaign --minutes 120 --headless` if validation succeeds. Estimated 197 s/attempt, ~36 attempts in 120 min. No candidate promoted yet. Search local grip S1/S2/S4/S6, existing widening S1/S2/S3/S6, steering S1/S2/S3/S4/S6, S3 brake event threshold (also changes steering trim). Geometry clearance not verified; physical limits unknown. Local changes not synced to canonical repository.
 
