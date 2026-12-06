@@ -42,3 +42,6 @@ User wants to optimize a full **previous-exit → straight → brake zone → co
 ## Latest proposed winning-controller research roadmap (2026-12-05)
 Separate reproduced HKIS baseline (319.70 s, user-reported local result) from protected original 417.30 s controller. Prioritize telemetry/G-G observed envelope, bottleneck identification and targeted physical tests; then sensitivity screening, automated experiments, constrained Bayesian optimization of coupled active parameters, and optional residual RL. Validate against unchanged baseline using repeated clean full races. Physical limits are not established by normal race samples; upstream reuse permission and competition compliance remain unresolved.
 
+
+## Optimization sequence revision (2026-12-06)
+After adaptive screening plateau: offline collision and baseline-noise diagnosis; constrained Bayesian optimization using clean times and failure labels; global racing-line optimization; global speed-profile optimization; joint line/speed/controller refinement; residual RL; further fundamental architecture changes as justified. Preserve baseline and use independent repeated full-race comparisons. User agrees with diagnosis first and subsequent optimization sequence; no claim of exhaustive global optimum.
