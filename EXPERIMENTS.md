@@ -119,3 +119,6 @@ User screenshots/model confirm generated GG, speed-binned GG, section profiles a
 
 ## Automated headless Section 2 sweep (2026-12-05)
 User-supplied batch 51ad9972e224: 8 complete, 1 collision, plus previous baseline 4bd57d2bb88d_01 in same-source ranking. Grip rows 3.43/3.45/3.47; widening columns .85/.90/.95 m. Race times: 319.60/319.60/319.65; 319.65/319.70/319.65; 319.70/collision/319.75. Baseline repeat 319.70. Best observed .10 s gain, not repeated or attributed to Section 2 itself. Aggregate capability fields empty; individual telemetry/analysis verified by user listing. Later slots completed after collision, exact restart logs not reviewed.
+
+## Capability rebuild (2026-12-05)
+User-reported Codex offline result: bootstrap-frame filtering bug fixed. 62,570 valid response rows from 10 experiments including one pre-collision trace; 44 supported cells vs 42 in two-run baseline. New braking cells: 30–40 m/s with lateral demand >=15 m/s²; 70–80 m/s with lateral demand 5–<15 m/s². Demonstrated responses, not physical limits. Rebuild ID capability_rebuild_191418c3. Adaptive campaign and A/B validation implemented locally, offline checks reported passed, live runs pending.
