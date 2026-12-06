@@ -1,5 +1,9 @@
 # ROAR — next-chat handoff
 
+## Latest validation checkpoint (2026-12-05)
+B (S2 mu3.43, widening .85m) repeated319.60 s clean; A repeated319.65 s clean. Preview `python -m our_implementation.experiments --campaign --minutes 120 --dry-run`, then run `--campaign --minutes 120 --headless` from local winner repo root. Inspect campaign summary afterward. Adaptive scheduler still needs live validation.
+
+
 ## Latest next action (2026-12-05)
 In local ROAR-Winner-2026 root, run `python -m our_implementation.experiments --validate-best --headless`; inspect both repeat outcomes, then preview and run `--campaign --minutes 120 --dry-run` and `--campaign --minutes 120 --headless` if appropriate. Capability aggregation fixed offline (62,570 rows, 44 cells). Adaptive scheduler live validation pending. See ACTIVE_WORK.md latest entry. Local implementation is not on canonical main.
 
