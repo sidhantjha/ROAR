@@ -116,3 +116,6 @@ User-reported separate HKIS local checkout completed 319.70 s (official winning 
 
 ## First live performance audit (2026-12-05)
 User screenshots/model confirm generated GG, speed-binned GG, section profiles and potential map in local `our_implementation/outputs/telemetry_20261205_202351_607592`. Model max observed 71.4806454 m/s; observed P90 full brake 18.7589 m/s² at 60–70 m/s. Diagnostic profile underpredicts actual race, particularly S6–7. No validated gain or physical limit. Section 0 plot timing anomalous; low-speed acceleration spikes need review. Next baseline replay validation.
+
+## Automated headless Section 2 sweep (2026-12-05)
+User-supplied batch 51ad9972e224: 8 complete, 1 collision, plus previous baseline 4bd57d2bb88d_01 in same-source ranking. Grip rows 3.43/3.45/3.47; widening columns .85/.90/.95 m. Race times: 319.60/319.60/319.65; 319.65/319.70/319.65; 319.70/collision/319.75. Baseline repeat 319.70. Best observed .10 s gain, not repeated or attributed to Section 2 itself. Aggregate capability fields empty; individual telemetry/analysis verified by user listing. Later slots completed after collision, exact restart logs not reviewed.
