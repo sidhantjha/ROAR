@@ -1,5 +1,9 @@
 # ROAR — active workstream: section-tuned Pure Pursuit
 
+## Extended campaign review and next task (2026-12-06)
+User-supplied batch 1c13de4b6b55: 35 attempts, 27 complete, 8 collision, 5221.43 s wall, stopped because screening candidates exhausted. No time below 319.60. Six unchanged campaign controls span 319.60–319.75; prior B two clean319.60 runs do not establish improvement beyond variability. Five failures last observed near primary WP1313–1315 at 161–162 km/h; two near WP814 and one WP472. Last observation is not necessarily impact pose or cause. Aggregate 47 sources, 45 supported cells, no analysis errors. Next offline Codex diagnosis of recurring collision locations and baseline variability together, then constrained BO, global racing line and speed-profile optimization, joint optimization, residual RL, architecture changes as warranted. Preserve incumbent and raw records. Local implementation not synced.
+
+
 ## A/B validation completed (2026-12-05)
 User-supplied batch 3ef837e0029d: A (S2 mu3.43, widening .90m) repeat319.65 vs prior319.60; B (mu3.43, .85m) repeat319.60 vs prior319.60, both clean. B preferred provisional incumbent, 2/2 clean at319.60, not robust reliability proof. Aggregate sources now 12 including one collision trace; 44 supported cells and no analysis errors. Next preview `python -m our_implementation.experiments --campaign --minutes 120 --dry-run` then run `--campaign --minutes 120 --headless`. Adaptive campaign live execution still unverified. Local implementation not synced to canonical repo.
 
